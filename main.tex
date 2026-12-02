@@ -33,42 +33,48 @@
 
 \begin{document}
 	
+	% Diapositiva 1: Portada
 	\begin{frame}
 		\titlepage
 	\end{frame}
 	
+	% Diapositiva 2: Contexto Visual de PVIA (Diagrama escalado para verse completo)
+	% Diapositiva 2: Contexto Visual de PVIA (Diagrama con mayor ancho para apreciar flechas)
 	\begin{frame}{1. Contexto del PFC: Sistema PVIA (Quevedo)}
 		\begin{columns}[c]
-			\begin{column}{0.42\textwidth}
+			\begin{column}{0.37\textwidth}
+				\small
 				\textbf{Datos de campo (\texttt{TA-PFC-E1}):}
 				\begin{itemize}
+					\setlength{\itemsep}{4pt}
 					\item Consultas toman \textbf{5--10 min} en personal nuevo.
 					\item Jerga: \textit{automático}, \textit{vela}, \textit{taipe}, \textit{boquilla}.
 					\item Regresos por olvido de complementos.
 					\item Regla \texttt{RE-02}: PVIA sugiere, no sustituye.
 				\end{itemize}
 			\end{column}
-			\begin{column}{0.56\textwidth}
+			\begin{column}{0.70\textwidth}
 				\centering
 				\begin{tikzpicture}[
-					actor/.style={draw=blue!65!black, fill=blue!7, rounded corners=4pt, text width=2.55cm, minimum height=1.0cm, align=center, font=\small\bfseries},
-					core/.style={draw=teal!75!black, fill=teal!15, rounded corners=6pt, text width=2.7cm, minimum height=1.35cm, align=center, font=\normalsize\bfseries},
+					actor/.style={draw=blue!65!black, fill=blue!7, rounded corners=4pt, text width=2.45cm, minimum height=0.95cm, align=center, font=\small\bfseries},
+					core/.style={draw=teal!75!black, fill=teal!15, rounded corners=6pt, text width=2.55cm, minimum height=1.25cm, align=center, font=\normalsize\bfseries},
 					arr/.style={-{Stealth[scale=1.1]}, very thick, draw=gray!80!black}]
-					\node[core] (pvia) at (0.6, 0) {Sistema PVIA\\(Mostrador)};
-					\node[actor] (cli)  at (-2.7, -1.35) {Cliente\\Mostrador};
-					\node[actor] (vend) at (-2.7, 1.35) {Vendedor / Cajera\\(\texttt{SH-01}, \texttt{SH-04})};
-					\node[actor] (prop) at (3.7, 1.35) {Propietario\\(\texttt{SH-03})};
-					\node[actor] (ext)  at (3.7, -1.35) {Sistema Contable\\(\texttt{EXT-02})};
+					\node[core] (pvia) at (0.35, 0) {Sistema PVIA\\(Mostrador)};
+					\node[actor] (cli)  at (-2.75, -1.35) {Cliente\\Mostrador};
+					\node[actor] (vend) at (-2.75, 1.35) {Vendedor / Cajera\\(\texttt{SH-01}, \texttt{SH-04})};
+					\node[actor] (prop) at (3.35, 1.35) {Propietario\\(\texttt{SH-03})};
+					\node[actor] (ext)  at (3.35, -1.35) {Sistema Contable\\(\texttt{EXT-02})};
 					\draw[arr] (cli) -- node[left, font=\small] {Consulta} (vend);
 					\draw[arr] (vend) -- (pvia);
 					\draw[arr] (prop) -- (pvia);
 					\draw[arr] (pvia) -- (ext);
 				\end{tikzpicture}
-				\par\vspace{4pt}\small\textit{Frontera operativa y actores levantados en el local.}
+				\par\vspace{1pt}\small\textit{Frontera operativa y actores levantados en el local.}
 			\end{column}
 		\end{columns}
 	\end{frame}
 	
+	% Diapositiva 3: Técnica 1 - Entrevista Semiestructurada
 	\begin{frame}{2. Técnica 1: Entrevista Semiestructurada}
 		\begin{columns}[c]
 			\begin{column}{0.44\textwidth}
@@ -97,6 +103,7 @@
 		\end{columns}
 	\end{frame}
 	
+	% Diapositiva 4: Técnica 2 - Observación Directa
 	\begin{frame}{3. Técnica 2: Observación Directa (\textit{Shadowing})}
 		\begin{columns}[c]
 			\begin{column}{0.44\textwidth}
@@ -125,7 +132,156 @@
 		\end{columns}
 	\end{frame}
 	
-	\begin{frame}[allowframebreaks]{Referencias Bibliográficas (IEEE)}
+	% Diapositiva 5: Herramienta 1 - ReqView (Espaciado compacto para ver "Casos reales")
+	\begin{frame}{4. Herramienta 1: ReqView (Gestión Formal de IR)}
+		\begin{columns}[c]
+			\begin{column}{0.43\textwidth}
+				\small
+				\begin{itemize}
+					\setlength{\itemsep}{3pt}
+					\item \textbf{Actividad IR:} Documentación y gestión \cite{pohl2025}.
+					\item \textbf{Estándar:} ISO/IEC/IEEE 29148 \cite{iso29148}.
+					\item \textbf{Función:} Trazabilidad (RTM) y ReqIF.
+					\item \textbf{Madurez:} Comercial desde 2014 (Desktop v2.22.5).
+					\item \textbf{Casos reales:} Industria médica y automotriz.
+				\end{itemize}
+			\end{column}
+			\begin{column}{0.55\textwidth}
+				\centering
+				\includegraphics[width=\linewidth,height=4.0cm,keepaspectratio]{figuras/captura_reqview_interfaz.png}
+				\par\vspace{3pt}\scriptsize\textit{Fuente: Elaboración propia en ReqView Desktop v2.22.5, capturada el 02/12/2026.}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	% Diapositiva 6: Herramienta 2 - Gemini
+	\begin{frame}{5. Herramienta 2: Gemini (IA Generativa en IR)}
+		\begin{columns}[c]
+			\begin{column}{0.43\textwidth}
+				\small
+				\begin{itemize}
+					\setlength{\itemsep}{3pt}
+					\item \textbf{Actividad IR:} Elicitación y análisis PLN \cite{cheng2026}.
+					\item \textbf{Función:} Extrae candidatos desde actas.
+					\item \textbf{Madurez:} Etapa temprana en IR \cite{siddeshwar2024}.
+					\item \textbf{Fallo típico:} Alucinaciones y sesgos \cite{cheng2026}.
+					\item \textbf{Control:} Revisión humana obligatoria.
+				\end{itemize}
+			\end{column}
+			\begin{column}{0.55\textwidth}
+				\centering
+				\includegraphics[width=\linewidth,height=4.0cm,keepaspectratio]{figuras/captura_gemini_extraccion.png}
+				\par\vspace{3pt}\scriptsize\textit{Fuente: Elaboración propia en Gemini Web (Dic 2026), capturada el 02/12/2026.}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	% Diapositiva 7: Tabla Comparativa (5 Criterios)
+	\begin{frame}{6. Comparativa: ReqView vs. Gemini}
+		\begin{table}
+			\centering
+			\small
+			\renewcommand{\arraystretch}{1.22}
+			\begin{tabularx}{\textwidth}{@{}p{3.1cm}YY@{}}
+				\toprule
+				\textbf{Criterio} & \textbf{ReqView (CASE RM)} & \textbf{Gemini (IA Generativa)} \\
+				\midrule
+				\textbf{1. Fase de IR} & Documentación, atributos y RTM. & Elicitación asistida y síntesis de actas. \\
+				\textbf{2. Trazabilidad} & Bidireccional nativa y ReqIF \cite{iso29148}. & Sin trazabilidad ni líneas base. \\
+				\textbf{3. Madurez} & Consolidada; salidas deterministas. & Temprana en IR; riesgo de alucinación \cite{cheng2026}. \\
+				\textbf{4. Datos / LOPDP} & Local / Git controlado por equipo \cite{lopdp2021}. & Nube externa; requiere anonimización. \\
+				\textbf{5. Curva / Costo} & Curva media; plan gratuito limitado. & Curva baja; acceso freemium directo. \\
+				\bottomrule
+			\end{tabularx}
+		\end{table}
+	\end{frame}
+	
+	% Diapositiva 8: Flujo de Demostración en Vivo
+	\begin{frame}{7. Demostración en Vivo: Flujo sobre Artefacto PVIA}
+		\centering
+		\vspace{0.1cm}
+		\begin{tikzpicture}[node distance=0.35cm,
+			box/.style={draw=blue!65!black, fill=blue!7, rounded corners=5pt, text width=2.85cm, minimum height=2.65cm, align=center, font=\small},
+			ver/.style={draw=orange!80!black, fill=orange!12, rounded corners=5pt, text width=2.85cm, minimum height=2.65cm, align=center, font=\small},
+			outb/.style={draw=teal!75!black, fill=teal!10, rounded corners=5pt, text width=2.85cm, minimum height=2.65cm, align=center, font=\small},
+			arr/.style={-{Stealth[scale=1.1]}, very thick, draw=gray!80!black}]
+			\node[box] (in) {\textbf{1. ENTRADA}\\[6pt]Acta anonimizada\\\texttt{ACTA-ELI-CAJ}\\\textit{(jerga y demoras)}};
+			\node[box, right=of in] (proc) {\textbf{2. PROCESO IA}\\[6pt]Gemini propone\\candidatos RF/RNF\\y glosario local};
+			\node[ver, right=of proc] (chk) {\textbf{3. AUDITORÍA}\\[6pt]Equipo corrige\\alucinaciones con\\regla \texttt{RE-02}};
+			\node[outb, right=of chk] (out) {\textbf{4. SALIDA CASE}\\[6pt]ReqView enlaza\\\texttt{StRS} $\leftrightarrow$ \texttt{SRS}\\y exporta RTM};
+			\draw[arr] (in) -- (proc);
+			\draw[arr] (proc) -- (chk);
+			\draw[arr] (chk) -- (out);
+		\end{tikzpicture}
+		\vspace{0.35cm}
+		\par\normalsize Respaldos de entrada, salida y video en \texttt{/GA-SUM-02/demo/}.
+	\end{frame}
+	
+	% Diapositiva 9: Evidencia de Auditoría Propia
+	\begin{frame}{8. Auditoría Propia: Verificación IA $\rightarrow$ ReqView}
+		\begin{columns}[c]
+			\begin{column}{0.48\textwidth}
+				\centering
+				\includegraphics[width=\linewidth,height=3.85cm,keepaspectratio]{figuras/auditoria_gemini_diff.png}
+				\par\vspace{3pt}\scriptsize\textit{Auditoría propia: salida Gemini vs. acta PVIA (02/12/2026).}
+				\par\small\textbf{Ajuste:} Se descartó sustitución automática (\texttt{RE-02}).
+			\end{column}
+			\begin{column}{0.48\textwidth}
+				\centering
+				\includegraphics[width=\linewidth,height=3.85cm,keepaspectratio]{figuras/auditoria_reqview_rtm.png}
+				\par\vspace{3pt}\scriptsize\textit{ReqView Desktop v2.22.5 (RTM \texttt{StRS} $\leftrightarrow$ \texttt{SRS}, 02/12/2026).}
+				\par\small\textbf{Salida:} Matriz RTM verificada en \texttt{salida\_rtm\_reqview.html}.
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	% Diapositiva 10: Recomendación para PVIA
+	\begin{frame}{9. Recomendación para PVIA y Mitigación}
+		\begin{columns}[T]
+			\begin{column}{0.48\textwidth}
+				\textbf{Combinación elegida:}
+				\begin{itemize}
+					\item \textbf{Técnicas:} Entrevista + Observación.
+					\item \textbf{Herramientas:} Gemini + ReqView.
+				\end{itemize}
+				\vspace{0.15cm}
+				\textbf{Motivos en PVIA:}
+				\begin{enumerate}
+					\item Conocimiento tácito en mostrador.
+					\item Trazabilidad frente a \texttt{EXT-02}.
+				\end{enumerate}
+			\end{column}
+			\begin{column}{0.48\textwidth}
+				\textbf{Riesgo principal:}
+				\begin{itemize}
+					\item Requisitos inventados por IA o fuga de datos.
+				\end{itemize}
+				\vspace{0.15cm}
+				\textbf{Mitigación aplicada:}
+				\begin{enumerate}
+					\item Anonimización previa (LOPDP \cite{lopdp2021}).
+					\item Cotejo manual contra \texttt{ACTA-ELI-*}.
+				\end{enumerate}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	% Diapositiva 11: Declaración de Uso de IA
+	\begin{frame}{10. Declaración de Uso de Inteligencia Artificial}
+		\begin{itemize}
+			\item \textbf{Herramienta:} Gemini (Google, Gemini 3 Flash Web, dic. 2026), distinta de la instancia demostrada \cite{acm2018}.
+			\item \textbf{Uso:} Esquema de diapositivas, diagramas TikZ y depuración de errores \LaTeX{}.
+			\item \textbf{Verificación del equipo:}
+			\begin{itemize}
+				\item Cotejo contra \texttt{TA-PFC-E1} y entrevistas reales de PVIA.
+				\item Comprobación directa de DOI/ISBN en \texttt{referencias.bib}.
+				\item Ejecución real en ReqView Desktop v2.22.5 y compilación del PDF.
+			\end{itemize}
+		\end{itemize}
+	\end{frame}
+	
+	% Diapositiva 12: Referencias Bibliográficas
+	\begin{frame}[allowframebreaks]{11. Referencias Bibliográficas (IEEE)}
 		\small
 		\printbibliography
 	\end{frame}
