@@ -1,0 +1,133 @@
+\documentclass[aspectratio=169,14pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{whale}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{csquotes}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\usepackage[backend=biber,style=ieee,citestyle=numeric-comp]{biblatex}
+\addbibresource{referencias.bib}
+
+\title[GA-EXP-01 $\cdot$ Elicitación y Herramientas IR]{Técnicas de Elicitación y Herramientas Automatizadas de Apoyo a la IR}
+\subtitle{Aplicación al Proyecto Fin de Curso: Sistema PVIA}
+\author[Gilces, Rivera]{José Ignacio Gilces Carranza \and Jonathan Javier Rivera Suárez}
+\institute[UTEQ $\cdot$ ISR-401]{Universidad Técnica Estatal de Quevedo $\cdot$ Ingeniería de Requerimientos (ISR-401)}
+\date{Diciembre de 2026}
+
+\begin{document}
+	
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+	\begin{frame}{1. Contexto del PFC: Sistema PVIA (Quevedo)}
+		\begin{columns}[c]
+			\begin{column}{0.42\textwidth}
+				\textbf{Datos de campo (\texttt{TA-PFC-E1}):}
+				\begin{itemize}
+					\item Consultas toman \textbf{5--10 min} en personal nuevo.
+					\item Jerga: \textit{automático}, \textit{vela}, \textit{taipe}, \textit{boquilla}.
+					\item Regresos por olvido de complementos.
+					\item Regla \texttt{RE-02}: PVIA sugiere, no sustituye.
+				\end{itemize}
+			\end{column}
+			\begin{column}{0.56\textwidth}
+				\centering
+				\begin{tikzpicture}[
+					actor/.style={draw=blue!65!black, fill=blue!7, rounded corners=4pt, text width=2.55cm, minimum height=1.0cm, align=center, font=\small\bfseries},
+					core/.style={draw=teal!75!black, fill=teal!15, rounded corners=6pt, text width=2.7cm, minimum height=1.35cm, align=center, font=\normalsize\bfseries},
+					arr/.style={-{Stealth[scale=1.1]}, very thick, draw=gray!80!black}]
+					\node[core] (pvia) at (0.6, 0) {Sistema PVIA\\(Mostrador)};
+					\node[actor] (cli)  at (-2.7, -1.35) {Cliente\\Mostrador};
+					\node[actor] (vend) at (-2.7, 1.35) {Vendedor / Cajera\\(\texttt{SH-01}, \texttt{SH-04})};
+					\node[actor] (prop) at (3.7, 1.35) {Propietario\\(\texttt{SH-03})};
+					\node[actor] (ext)  at (3.7, -1.35) {Sistema Contable\\(\texttt{EXT-02})};
+					\draw[arr] (cli) -- node[left, font=\small] {Consulta} (vend);
+					\draw[arr] (vend) -- (pvia);
+					\draw[arr] (prop) -- (pvia);
+					\draw[arr] (pvia) -- (ext);
+				\end{tikzpicture}
+				\par\vspace{4pt}\small\textit{Frontera operativa y actores levantados en el local.}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{2. Técnica 1: Entrevista Semiestructurada}
+		\begin{columns}[c]
+			\begin{column}{0.44\textwidth}
+				\begin{itemize}
+					\item \textbf{Conocimiento:} Explícito / declarado \cite{ireb2026, pohl2025}.
+					\item \textbf{Fuentes:} \texttt{SH-01}, \texttt{SH-03}, \texttt{SH-04}.
+					\item \textbf{Ventaja:} Explora reglas y excepciones.
+					\item \textbf{Límite:} Sesgo y omisión de rutinas.
+					\item \textbf{Uso:} Inicio del levantamiento \cite{wiegers2013}.
+				\end{itemize}
+			\end{column}
+			\begin{column}{0.54\textwidth}
+				\centering
+				\begin{tikzpicture}[node distance=0.28cm,
+					paso/.style={draw=blue!65!black, fill=blue!6, rounded corners=4pt, text width=6.4cm, minimum height=0.82cm, align=center, font=\small},
+					arr/.style={-{Stealth[scale=1.05]}, very thick, draw=blue!65!black}]
+					\node[paso] (s1) {\textbf{1. Guion:} Bloques \texttt{ACTA-ELI-01} + LOPDP \cite{lopdp2021}};
+					\node[paso, below=of s1] (s2) {\textbf{2. Sesión:} Preguntas abiertas (\textit{5 Whys})};
+					\node[paso, below=of s2] (s3) {\textbf{3. Acta:} Transcripción anonimizada};
+					\node[paso, below=of s3] (s4) {\textbf{4. Cierre:} Contraste entre cajera y dueño};
+					\draw[arr] (s1) -- (s2);
+					\draw[arr] (s2) -- (s3);
+					\draw[arr] (s3) -- (s4);
+				\end{tikzpicture}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{3. Técnica 2: Observación Directa (\textit{Shadowing})}
+		\begin{columns}[c]
+			\begin{column}{0.44\textwidth}
+				\begin{itemize}
+					\item \textbf{Conocimiento:} Tácito / operativo \cite{ireb2026, pohl2025}.
+					\item \textbf{Fuente:} Mostrador en hora pico (\texttt{OBS-01}).
+					\item \textbf{Ventaja:} Mide tiempos y jerga real.
+					\item \textbf{Límite:} Efecto Hawthorne y duración.
+					\item \textbf{Uso:} Flujos rápidos de venta \cite{wiegers2013}.
+				\end{itemize}
+			\end{column}
+			\begin{column}{0.54\textwidth}
+				\centering
+				\begin{tikzpicture}[node distance=0.28cm,
+					paso/.style={draw=teal!75!black, fill=teal!8, rounded corners=4pt, text width=6.4cm, minimum height=0.82cm, align=center, font=\small},
+					arr/.style={-{Stealth[scale=1.05]}, very thick, draw=teal!75!black}]
+					\node[paso] (o1) {\textbf{1. Ficha:} Variables de tiempo y sinónimos};
+					\node[paso, below=of o1] (o2) {\textbf{2. Encuadre:} Ubicación sin interrumpir venta};
+					\node[paso, below=of o2] (o3) {\textbf{3. Registro:} Tiempos y complementos olvidados};
+					\node[paso, below=of o3] (o4) {\textbf{4. Cruce:} Hechos observados vs. entrevistas};
+					\draw[arr] (o1) -- (o2);
+					\draw[arr] (o2) -- (o3);
+					\draw[arr] (o3) -- (o4);
+				\end{tikzpicture}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}[allowframebreaks]{Referencias Bibliográficas (IEEE)}
+		\small
+		\printbibliography
+	\end{frame}
+	
+\end{document}
