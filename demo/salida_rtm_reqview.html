@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>
+      proyecto_pvia
+  </title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" />
+  <style>
+    /* Customization of standard HTML styles */
+    p {
+      margin-top: 0em;
+      margin-bottom: 0.5em;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 0em;
+      margin-bottom: 0.25em;
+      unicode-bidi: plaintext;
+      text-align: start;
+    }
+    table {
+      border-spacing: 1em;
+    }
+    th {
+      text-align: center;
+    }
+    ul, ol {
+      margin-bottom: 0;
+      padding-inline-start: 20px;
+      padding-inline-end: 20px;
+    }
+    pre {
+      background-color: #efefef;
+      border: 1px solid #ccc;
+      padding: 5px;
+    }
+    math {
+      font-family: "Latin Modern Math", "Cambria Math", "STIX Two Math", "STIX Math", "DejaVu Math TeX Gyre", math;
+    }
+
+    /* Customization of ReqView styles */
+    .doc {
+      margin-bottom: 5em;
+    }
+    .heading {
+      margin: 1em;
+      margin-top: 2em;
+      margin-bottom: 2em;
+    }
+    .filter {
+      text-align: right;
+      margin: 1em;
+    }
+    .reqviewTable {
+      margin: 1em;
+    }
+    .reqviewTable h1 {
+      font-size: 1.6rem;
+    }
+    .reqviewTable h2 {
+      font-size: 1.4rem;
+    }
+    .reqviewTable h3 {
+      font-size: 1.3rem;
+    }
+    .reqviewTable h4 {
+      font-size: 1.2rem;
+    }
+    .reqviewTable h5 {
+      font-size: 1.1rem;
+    }
+    .reqviewTable h6 {
+      font-size: 1rem;
+    }
+    .reqviewTable > table > thead > tr > th {
+      text-align: left;
+    }
+    /* Customization of our styles */
+    .id-col {
+      min-width: 5em;
+      vertical-align: top;
+    }
+    .description-col {
+      min-width: 30em;
+      vertical-align: top;
+    }
+    .discussion-col {
+      min-width: 15em;
+      vertical-align: top;
+    }
+    .links-col {
+      min-width: 15em;
+      vertical-align: top;
+    }
+    .custom-col {
+      min-width: 10em;
+      vertical-align: top;
+    }
+    .comment-text {
+      padding-top: 5px;
+      padding-bottom: 10px;
+    }
+    .attachment {
+      font-style: italic;
+      margin-top: 0.5em;
+      margin-bottom: 0.5em;
+    }
+    .attachment img {
+      max-width: 90%;
+      height: auto;
+      display: block;
+    }
+    .links-type-name {
+      font-style: italic;
+    }
+    .link {
+      margin-left: 16px;
+    }
+    td.custom-col div.htmlContent {
+      min-width: 15em;
+    }
+    .deleted {
+      color: #666;
+    }
+    .deleted .id-col,
+    .deleted .description-col,
+    .link.deleted {
+      text-decoration: line-through;
+    }
+    .deleted a {
+      color: gray;
+    }
+    .deleted img {
+      filter: grayscale(100%);
+      -webkit-filter: grayscale(100%);
+    }
+    .htmlContent table {
+      border: 1px solid black;
+      border-collapse: collapse;
+      width: auto;
+    }
+    .htmlContent th, .htmlContent td {
+      border: 1px solid #b5bcc7;
+      vertical-align: top;
+      padding: 3px 7px 2px 7px;
+    }
+    .htmlContent th {
+      padding-top: 5px;
+      padding-bottom: 4px;
+      background: silver;
+      border-bottom: none !important;
+    }
+    .mathml {
+      text-align: center;
+      font-size: 1.1em;
+    }
+    /** Override Bootstrap print */
+    @media print {
+      @page {
+        size: initial;
+      }
+      body {
+        min-width: unset !important;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="doc">
+  <div class="heading">
+    <h1 class="display-4">StRS: Stakeholder Requirements Specification</h1>
+  </div>
+  <div class="reqviewTable table-responsive-md">
+    <table class="table table-sm">
+      <!-- Heading of the requirements table -->
+      <thead>
+        <tr>
+          <th class="id-col"><i class="fas fa-asterisk"></i> ID</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Type</th>
+          <th class="description-col"><i class="fas fa-align-left"></i> Description</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Source</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Rationale</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Priority</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Status</th>
+        </tr>
+      </thead>
+
+      <!-- Requirements table with list of requirements -->
+      <tbody>
+        <tr>
+          <td class="id-col"><a id="StRS-1"></a>StRS-1</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>1&nbsp;Introduction</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-2"></a>StRS-2</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.1&nbsp;Stakeholder purpose</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-3"></a>StRS-3</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.2&nbsp;Stakeholder scope</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-4"></a>StRS-4</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.3&nbsp;Overview</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-5"></a>StRS-5</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.4&nbsp;Stakeholders</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-6"></a>StRS-6</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.5&nbsp;Definitions</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-7"></a>StRS-7</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.6&nbsp;Acronyms and abbreviations</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-8"></a>StRS-8</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>2&nbsp;Business management requirements</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-9"></a>StRS-9</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.1&nbsp;Business environment</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-10"></a>StRS-10</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.2&nbsp;Mission, goals and objectives</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-11"></a>StRS-11</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.3&nbsp;Business model</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-12"></a>StRS-12</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.4&nbsp;Information environment</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-13"></a>StRS-13</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>3&nbsp;System operational requirements</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-14"></a>StRS-14</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>3.1&nbsp;System processes</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-26"></a>StRS-26</td>
+          <td class="custom-col htmlContent">Functional Requirement</td>
+                      <td class="description-col">
+            
+            <div class="htmlContent"><p>Búsqueda rápida por nombres locales y técnicos: El personal de mostrador necesita localizar productos eléctricos utilizando tanto el código y nombre técnico como los sinónimos locales empleados por los clientes (ej. automático, vela, breaker, taipe, boquilla), reduciendo el tiempo de consulta de 5-10 minutos a menos de 15 segundos.</p></div>
+          </td>
+          <td class="custom-col htmlContent">ACTA-ELI-CAJ-01, ACTA-ELI-CAJ-02</td>
+                      <td class="custom-col htmlContent"><p>Eliminar demora de 5-10 min en vendedores nuevos</p></td>
+                      <td class="custom-col htmlContent">High</td>
+                      <td class="custom-col htmlContent">Approved</td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-27"></a>StRS-27</td>
+          <td class="custom-col htmlContent">Functional Requirement</td>
+                      <td class="description-col">
+            
+            <div class="htmlContent"><p>Sugerencia asistida de complementos sin sustitución automática: El sistema debe sugerir al vendedor los productos complementarios habituales con existencias reales en bodega, dejando siempre la decisión final de oferta o pedido en 24 a 48 horas en manos del vendedor (Regla RE-02).</p></div>
+          </td>
+          <td class="custom-col htmlContent">ACTA-ELI-CAJ-02, ACTA-ELI-ADM-01</td>
+                      <td class="custom-col htmlContent"><p>Evitar daños por sustitución automática y regresos por olvido</p></td>
+                      <td class="custom-col htmlContent">High</td>
+                      <td class="custom-col htmlContent">Approved</td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-28"></a>StRS-28</td>
+          <td class="custom-col htmlContent">Interface Requirement</td>
+                      <td class="description-col">
+            
+            <div class="htmlContent"><p>Convivencia operativa sin duplicidad con sistema contable: La plataforma PVIA debe coexistir con el sistema contable actual (EXT-02) sin duplicar inventarios ni ralentizar la atención en mostrador durante las horas pico.</p></div>
+          </td>
+          <td class="custom-col htmlContent">ACTA-ELI-ADM-01</td>
+                      <td class="custom-col htmlContent"><p>Mantener integridad tributaria SRI del sistema actual</p></td>
+                      <td class="custom-col htmlContent">High</td>
+                      <td class="custom-col htmlContent">Approved</td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-15"></a>StRS-15</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>3.2&nbsp;System operational policies and rules</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-16"></a>StRS-16</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>3.3&nbsp;Operational constraints</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-17"></a>StRS-17</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>3.4&nbsp;System operational modes and states</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-18"></a>StRS-18</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>3.5&nbsp;System operational quality</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-19"></a>StRS-19</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>4&nbsp;User requirements</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-20"></a>StRS-20</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>5&nbsp;Detailed life-cycle concepts of proposed system</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-21"></a>StRS-21</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>5.1&nbsp;Operational concept</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-22"></a>StRS-22</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>5.2&nbsp;Operational scenarios</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-23"></a>StRS-23</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>6&nbsp;Other detailed concepts of proposed system</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-24"></a>StRS-24</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>7&nbsp;Project constraints</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="StRS-25"></a>StRS-25</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>8&nbsp;References</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+      </tbody>
+    </table>
+  </div>
+  <hr>
+  <div class="float-right mr-4"><em>Last modified by <a href="mailto:jgilcesc3@uteq.edu.ec">Jose Gilces, UTEQ</a> on 2026-12-02 12:50</em></div>
+  </div>
+  <div class="doc">
+  <div class="heading">
+    <h1 class="display-4">SRS: Software Requirements Specification</h1>
+  </div>
+  <div class="reqviewTable table-responsive-md">
+    <table class="table table-sm">
+      <!-- Heading of the requirements table -->
+      <thead>
+        <tr>
+          <th class="id-col"><i class="fas fa-asterisk"></i> ID</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Type</th>
+          <th class="description-col"><i class="fas fa-align-left"></i> Description</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Source</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Rationale</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Priority</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Status</th>
+          <th class="custom-col"><i class="fas fa-cog"></i> Ver. Method</th>
+        </tr>
+      </thead>
+
+      <!-- Requirements table with list of requirements -->
+      <tbody>
+        <tr>
+          <td class="id-col"><a id="SRS-1"></a>SRS-1</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>1&nbsp;Introduction</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-2"></a>SRS-2</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.1&nbsp;Purpose</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-3"></a>SRS-3</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.2&nbsp;Scope</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-4"></a>SRS-4</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.3&nbsp;Product perspective</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-5"></a>SRS-5</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.1&nbsp;System interfaces</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-6"></a>SRS-6</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.2&nbsp;User interfaces</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-7"></a>SRS-7</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.3&nbsp;Hardware interfaces</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-8"></a>SRS-8</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.4&nbsp;Software interfaces</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-9"></a>SRS-9</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.5&nbsp;Communications interfaces</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-10"></a>SRS-10</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.6&nbsp;Memory constraints</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-11"></a>SRS-11</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.7&nbsp;Operations</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-12"></a>SRS-12</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.8&nbsp;Site adaptation requirements</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-13"></a>SRS-13</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h4>1.3.9&nbsp;Interfaces with  services</h4>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-14"></a>SRS-14</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.4&nbsp;Product functions</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-15"></a>SRS-15</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.5&nbsp;User  characteristics</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-16"></a>SRS-16</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.6&nbsp;Limitations</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-17"></a>SRS-17</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.7&nbsp;Assumptions and dependencies</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-18"></a>SRS-18</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.8&nbsp;Definitions</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-19"></a>SRS-19</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>1.9&nbsp;Acronyms and abbreviations</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-20"></a>SRS-20</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>2&nbsp;Requirements</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-21"></a>SRS-21</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.1&nbsp;External interfaces</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-22"></a>SRS-22</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.2&nbsp;Functions</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-32"></a>SRS-32</td>
+          <td class="custom-col htmlContent">Functional Requirement</td>
+                      <td class="description-col">
+            
+            <div class="htmlContent"><p>RF-01 Búsqueda multicriterio: El sistema deberá permitir buscar productos por código, nombre técnico y sinónimos locales registrados en el glosario, mostrando simultáneamente existencias disponibles, precio y atributos técnicos principales (potencia en HP, tensión, corriente y dimensiones).</p></div>
+          </td>
+          <td class="custom-col htmlContent">ACTA-ELI-CAJ-01 / Gemini + Auditoría Equipo</td>
+                      <td class="custom-col htmlContent"><p>Implementa StRS-26 tras validación de glosario local</p></td>
+                      <td class="custom-col htmlContent">High</td>
+                      <td class="custom-col htmlContent">Approved</td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-33"></a>SRS-33</td>
+          <td class="custom-col htmlContent">Functional Requirement</td>
+                      <td class="description-col">
+            
+            <div class="htmlContent"><p>RF-02 Recomendación informativa de complementos: El sistema deberá mostrar en pantalla una lista de productos complementarios compatibles con stock positivo cuando se seleccione un artículo principal, sin agregar automáticamente ítems al pedido ni sustituir productos agotados sin confirmación explícita del vendedor (Regla RE-02).</p></div>
+          </td>
+          <td class="custom-col htmlContent">ACTA-ELI-CAJ-02, ADM-01 / Auditado (corregido de Gemini)</td>
+                      <td class="custom-col htmlContent"><p>Implementa StRS-27 descartando sustitución automática sugerida por IA</p></td>
+                      <td class="custom-col htmlContent">High</td>
+                      <td class="custom-col htmlContent">Approved</td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr class="deleted">
+          <td class="id-col"><a id="SRS-34"></a>SRS-34 <i class="fas fa-trash-alt"></i></td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="description-col">
+            
+            <div class="htmlContent"><p>RNF-01 Tiempo de respuesta en mostrador: El sistema deberá devolver los resultados de búsqueda y sugerencias de complementos en un tiempo igual o inferior a 2,0 segundos en el percentil 95 bajo operacion normal de mostrador en hora pico.</p></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-23"></a>SRS-23</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.3&nbsp;Usability requirements</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-24"></a>SRS-24</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.4&nbsp;Performance requirements</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-35"></a>SRS-35</td>
+          <td class="custom-col htmlContent">Non-func. Requirement</td>
+                      <td class="description-col">
+            
+            <div class="htmlContent"><p>RNF-01 Tiempo de respuesta en mostrador: El sistema deberá devolver los resultados de búsqueda y sugerencias de complementos en un tiempo igual o inferior a 2,0 segundos en el percentil 95 bajo operacion normal de mostrador en hora pico.</p></div>
+          </td>
+          <td class="custom-col htmlContent">ACTA-ELI-CAJ-02 / Métrica Equipo</td>
+                      <td class="custom-col htmlContent"><p>Garantiza fluidez de atención frente a StRS-26 y StRS-28</p></td>
+                      <td class="custom-col htmlContent">High</td>
+                      <td class="custom-col htmlContent">Approved</td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-25"></a>SRS-25</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.5&nbsp;Logical database requirements</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-26"></a>SRS-26</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.6&nbsp;Design constraints</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-27"></a>SRS-27</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.7&nbsp;Standards compliance</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-28"></a>SRS-28</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h3>2.8&nbsp;Software system attributes</h3>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-29"></a>SRS-29</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>3&nbsp;Verification</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-30"></a>SRS-30</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>4&nbsp;Supporting information</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+        <tr>
+          <td class="id-col"><a id="SRS-31"></a>SRS-31</td>
+          <td class="custom-col htmlContent">Section</td>
+                      <td class="description-col">
+            <h2>5&nbsp;References</h2>
+            <div class="htmlContent"></div>
+          </td>
+          <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                      <td class="custom-col htmlContent"></td>
+                    </tr>
+      </tbody>
+    </table>
+  </div>
+  <hr>
+  <div class="float-right mr-4"><em>Last modified by <a href="mailto:jgilcesc3@uteq.edu.ec">Jose Gilces, UTEQ</a> on 2026-12-02 12:51</em></div>
+  </div>
+</body>
+</html>

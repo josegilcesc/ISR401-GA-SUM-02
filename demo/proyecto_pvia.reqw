@@ -1,0 +1,1531 @@
+{
+  "id": "proyecto_pvia",
+  "description": "Sistema de Ventas con Recomendacion IA para Suministros Electricos (PVIA)",
+  "documents": [
+    {
+      "id": "StRS",
+      "guid": "249294a3-a150-45b8-9a18-042401abc5e1",
+      "name": "Stakeholder Requirements Specification",
+      "lastId": 28,
+      "createdOn": "2026-12-02T16:20:53.567Z",
+      "createdBy": {
+        "name": "Jose Gilces",
+        "email": "jgilcesc3@uteq.edu.ec",
+        "company": "UTEQ"
+      },
+      "lastChangedOn": "2026-12-02T17:50:11.264Z",
+      "lastChangedBy": {
+        "name": "Jose Gilces",
+        "email": "jgilcesc3@uteq.edu.ec",
+        "company": "UTEQ"
+      },
+      "helpRef": "ISO/IEC/IEEE 29148:2018",
+      "data": [
+        {
+          "id": "1",
+          "guid": "9aff5f6f-d1af-47a7-aa29-f1eeaa1b1e4d",
+          "heading": "Introduction",
+          "helpRef": "8.3.1",
+          "type": "SEC",
+          "children": [
+            {
+              "id": "2",
+              "guid": "812c8d1f-052d-4c4f-8f85-48883ab6f01a",
+              "heading": "Stakeholder purpose",
+              "helpRef": "9.4.2",
+              "type": "SEC"
+            },
+            {
+              "id": "3",
+              "guid": "5e155f61-9eb5-4037-a0b4-e1056412469f",
+              "heading": "Stakeholder scope",
+              "helpRef": "9.4.3",
+              "type": "SEC"
+            },
+            {
+              "id": "4",
+              "guid": "ff2c1219-ef98-4c51-b6cf-d025524e6ee9",
+              "heading": "Overview",
+              "helpRef": "9.4.4",
+              "type": "SEC"
+            },
+            {
+              "id": "5",
+              "guid": "112dbc4c-73c7-464c-b985-ed1b21e62f76",
+              "heading": "Stakeholders",
+              "helpRef": "9.4.5",
+              "type": "SEC"
+            },
+            {
+              "id": "6",
+              "guid": "2a4826a4-fc9f-4555-b016-137a11605e2f",
+              "heading": "Definitions",
+              "helpRef": "9.2.3",
+              "type": "SEC"
+            },
+            {
+              "id": "7",
+              "guid": "5cc1c6a4-1b00-4667-997d-1f9503740140",
+              "heading": "Acronyms and abbreviations",
+              "helpRef": "9.2.5",
+              "type": "SEC"
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "guid": "02f677a9-8ac3-4e2d-907b-053b49148d31",
+          "heading": "Business management requirements",
+          "type": "SEC",
+          "children": [
+            {
+              "id": "9",
+              "guid": "77b9bfba-96c2-4cbc-bf23-fb01f6d2bed1",
+              "heading": "Business environment",
+              "helpRef": "9.4.6",
+              "type": "SEC"
+            },
+            {
+              "id": "10",
+              "guid": "7e08cd0e-4d44-4df5-b768-df8258be6260",
+              "heading": "Mission, goals and objectives",
+              "helpRef": "9.4.7",
+              "type": "SEC"
+            },
+            {
+              "id": "11",
+              "guid": "a4b7cd8c-74da-425a-b489-7b40bd9e1289",
+              "heading": "Business model",
+              "helpRef": "9.4.8",
+              "type": "SEC"
+            },
+            {
+              "id": "12",
+              "guid": "182f16bc-5718-4ade-b34a-4d8853c70d5c",
+              "heading": "Information environment",
+              "helpRef": "9.4.9",
+              "type": "SEC"
+            }
+          ]
+        },
+        {
+          "id": "13",
+          "guid": "2f43946b-4874-4b33-b36a-f3b5c3430ce4",
+          "heading": "System operational requirements",
+          "type": "SEC",
+          "children": [
+            {
+              "id": "14",
+              "guid": "cab3d210-e8c4-4221-bbf7-3b0d253206b7",
+              "heading": "System processes",
+              "helpRef": "9.4.10",
+              "type": "SEC"
+            },
+            {
+              "id": "26",
+              "guid": "66b78736-d998-4b26-9dbb-da8473c89424",
+              "text": "<p>Búsqueda rápida por nombres locales y técnicos: El personal de mostrador necesita localizar productos eléctricos utilizando tanto el código y nombre técnico como los sinónimos locales empleados por los clientes (ej. automático, vela, breaker, taipe, boquilla), reduciendo el tiempo de consulta de 5-10 minutos a menos de 15 segundos.</p>",
+              "priority": "H",
+              "rationale": "<p>Eliminar demora de 5-10 min en vendedores nuevos</p>",
+              "source": "ACTA-ELI-CAJ-01, ACTA-ELI-CAJ-02",
+              "status": "Approved",
+              "type": "FR",
+              "links": {
+                "derives": [
+                  "SRS-32"
+                ]
+              },
+              "history": [
+                {
+                  "affectedNodeId": "13",
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:23:10.679Z",
+                  "docId": "StRS",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:23:10.679Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:27:34.091Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": "SEC"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:27:39.258Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": "FR"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:27:58.486Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:28:09.447Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:30:06.306Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:30:38.072Z"
+                },
+                {
+                  "attributesChanged": {
+                    "priority": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:30:44.813Z"
+                },
+                {
+                  "attributesChanged": {
+                    "status": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:30:58.059Z"
+                },
+                {
+                  "attributesChanged": {
+                    "status": "Draft"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:31:04.021Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "SRS-32"
+                    ],
+                    "type": "derives"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T17:14:58.074Z"
+                }
+              ]
+            },
+            {
+              "id": "27",
+              "guid": "ee591955-b3bb-4fc3-9f22-1c9e234f694d",
+              "text": "<p>Sugerencia asistida de complementos sin sustitución automática: El sistema debe sugerir al vendedor los productos complementarios habituales con existencias reales en bodega, dejando siempre la decisión final de oferta o pedido en 24 a 48 horas en manos del vendedor (Regla RE-02).</p>",
+              "priority": "H",
+              "rationale": "<p>Evitar daños por sustitución automática y regresos por olvido</p>",
+              "source": "ACTA-ELI-CAJ-02, ACTA-ELI-ADM-01",
+              "status": "Approved",
+              "type": "FR",
+              "history": [
+                {
+                  "affectedNodeId": "13",
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:31:18.546Z",
+                  "docId": "StRS",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:31:18.546Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:31:51.337Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:32:26.725Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": "ACTA-ELI-CAJ-01, ACTA-ELI-CAJ-02"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:32:51.423Z"
+                },
+                {
+                  "attributesChanged": {
+                    "priority": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:32:54.128Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:32:57.582Z"
+                },
+                {
+                  "attributesChanged": {
+                    "status": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:33:00.648Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "SRS-32"
+                    ],
+                    "type": "derives"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T17:44:04.132Z"
+                },
+                {
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T17:50:11.264Z",
+                  "removedLink": {
+                    "target": [
+                      "SRS-32"
+                    ],
+                    "type": "derives"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "28",
+              "guid": "0f3173c2-e8a4-42a8-bd76-c388f6b2f376",
+              "text": "<p>Convivencia operativa sin duplicidad con sistema contable: La plataforma PVIA debe coexistir con el sistema contable actual (EXT-02) sin duplicar inventarios ni ralentizar la atención en mostrador durante las horas pico.</p>",
+              "priority": "H",
+              "rationale": "<p>Mantener integridad tributaria SRI del sistema actual</p>",
+              "source": "ACTA-ELI-ADM-01",
+              "status": "Approved",
+              "type": "INT",
+              "history": [
+                {
+                  "affectedNodeId": "13",
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:33:28.887Z",
+                  "docId": "StRS",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:33:28.887Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:33:31.734Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:33:38.603Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:33:50.277Z"
+                },
+                {
+                  "attributesChanged": {
+                    "priority": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:33:58.528Z"
+                },
+                {
+                  "attributesChanged": {
+                    "status": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:34:01.759Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": "FR"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:43:58.410Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": "NFR"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:44:03.859Z"
+                }
+              ]
+            },
+            {
+              "id": "15",
+              "guid": "46c28f16-db92-41cc-b7a0-a53115e08e82",
+              "heading": "System operational policies and rules",
+              "helpRef": "9.4.11",
+              "type": "SEC"
+            },
+            {
+              "id": "16",
+              "guid": "351a253c-05d7-4c3e-9bec-7790aee7ed39",
+              "heading": "Operational constraints",
+              "helpRef": "9.4.12",
+              "type": "SEC"
+            },
+            {
+              "id": "17",
+              "guid": "34744b17-8c1a-4a64-9b73-69377e2aee15",
+              "heading": "System operational modes and states",
+              "helpRef": "9.4.13",
+              "type": "SEC"
+            },
+            {
+              "id": "18",
+              "guid": "4a1f206d-9cf4-4026-82c6-3f1cf6f7a3f1",
+              "heading": "System operational quality",
+              "helpRef": "9.4.14",
+              "type": "SEC"
+            }
+          ]
+        },
+        {
+          "id": "19",
+          "guid": "056ec1d9-2187-4e1b-a8d2-0c7650b01f2e",
+          "heading": "User requirements",
+          "helpRef": "9.4.15",
+          "type": "SEC"
+        },
+        {
+          "id": "20",
+          "guid": "8e9c9af0-a878-414e-b961-ba0a1b937d1f",
+          "heading": "Detailed life-cycle concepts of proposed system",
+          "type": "SEC",
+          "children": [
+            {
+              "id": "21",
+              "guid": "67b02124-a17a-4955-937c-70370b4fde5f",
+              "heading": "Operational concept",
+              "helpRef": "9.4.16",
+              "type": "SEC"
+            },
+            {
+              "id": "22",
+              "guid": "2092bede-cb57-4792-a855-1c2831dec2ec",
+              "heading": "Operational scenarios",
+              "helpRef": "9.4.17",
+              "type": "SEC"
+            }
+          ]
+        },
+        {
+          "id": "23",
+          "guid": "8923bbc7-5ac8-4b10-bb55-bc8c1abfe5e7",
+          "heading": "Other detailed concepts of proposed system",
+          "helpRef": "9.4.18",
+          "type": "SEC"
+        },
+        {
+          "id": "24",
+          "guid": "e7a00337-7c2e-4e8e-8f7b-4550e6cf19cd",
+          "heading": "Project constraints",
+          "helpRef": "9.4.19",
+          "type": "SEC"
+        },
+        {
+          "id": "25",
+          "guid": "1cf567eb-9489-4d6b-9896-67f3823d3d60",
+          "heading": "References",
+          "helpRef": "9.2.4",
+          "type": "SEC"
+        }
+      ],
+      "attributes": {
+        "difficulty": {
+          "name": "Difficulty",
+          "type": "enum",
+          "values": [
+            {
+              "key": "E",
+              "label": "Easy"
+            },
+            {
+              "key": "N",
+              "label": "Nominal"
+            },
+            {
+              "key": "D",
+              "label": "Difficult"
+            }
+          ]
+        },
+        "owner": {
+          "name": "Owner",
+          "type": "string"
+        },
+        "priority": {
+          "name": "Priority",
+          "type": "enum",
+          "values": [
+            {
+              "key": "L",
+              "label": "Low"
+            },
+            {
+              "key": "M",
+              "label": "Medium"
+            },
+            {
+              "key": "H",
+              "label": "High"
+            }
+          ]
+        },
+        "rationale": {
+          "name": "Rationale",
+          "type": "xhtml"
+        },
+        "source": {
+          "name": "Source",
+          "type": "string"
+        },
+        "status": {
+          "name": "Status",
+          "type": "enum",
+          "values": [
+            {
+              "key": "Draft"
+            },
+            {
+              "key": "Ready"
+            },
+            {
+              "key": "Reviewed"
+            },
+            {
+              "key": "Approved"
+            },
+            {
+              "key": "Released"
+            }
+          ]
+        },
+        "type": {
+          "name": "Type",
+          "type": "enum",
+          "values": [
+            {
+              "key": "FR",
+              "label": "Functional Requirement"
+            },
+            {
+              "key": "INT",
+              "label": "Interface Requirement"
+            },
+            {
+              "key": "NFR",
+              "label": "Non-func. Requirement"
+            },
+            {
+              "key": "SEC",
+              "label": "Section"
+            },
+            {
+              "key": "INF",
+              "label": "Information"
+            }
+          ]
+        }
+      },
+      "templateColumns": {
+      },
+      "views": {
+        "Primary": {
+          "columns": [
+            {
+              "columnId": "id",
+              "width": 77
+            },
+            {
+              "columnId": "type",
+              "width": 97
+            },
+            {
+              "columnId": "description",
+              "width": 372
+            },
+            {
+              "columnId": "source",
+              "width": 106
+            },
+            {
+              "columnId": "rationale",
+              "width": 150
+            },
+            {
+              "columnId": "priority",
+              "width": 96
+            },
+            {
+              "columnId": "status",
+              "width": 86
+            }
+          ],
+          "default": true
+        }
+      }
+    },
+    {
+      "id": "SRS",
+      "guid": "32d82ea1-496d-46e3-9fab-a612108d6fc5",
+      "name": "Software Requirements Specification",
+      "lastId": 35,
+      "createdOn": "2026-12-02T16:38:35.837Z",
+      "createdBy": {
+        "name": "Jose Gilces",
+        "email": "jgilcesc3@uteq.edu.ec",
+        "company": "UTEQ"
+      },
+      "lastChangedOn": "2026-12-02T17:51:08.277Z",
+      "lastChangedBy": {
+        "name": "Jose Gilces",
+        "email": "jgilcesc3@uteq.edu.ec",
+        "company": "UTEQ"
+      },
+      "helpRef": "ISO/IEC/IEEE 29148:2018",
+      "data": [
+        {
+          "id": "1",
+          "guid": "9cee49e1-b55b-417e-875e-be9662bf0a56",
+          "heading": "Introduction",
+          "helpRef": "8.5",
+          "type": "SEC",
+          "children": [
+            {
+              "id": "2",
+              "guid": "62d5c480-ec0d-4734-8e52-451e08ea82de",
+              "heading": "Purpose",
+              "helpRef": "9.6.2",
+              "type": "SEC"
+            },
+            {
+              "id": "3",
+              "guid": "2806a4e4-52ad-4cd3-a631-12049f2edcdf",
+              "heading": "Scope",
+              "helpRef": "9.6.3",
+              "type": "SEC"
+            },
+            {
+              "id": "4",
+              "guid": "215c5f0c-1d96-46fd-a32b-6207e99f7d1e",
+              "heading": "Product perspective",
+              "helpRef": "9.6.4",
+              "type": "SEC",
+              "children": [
+                {
+                  "id": "5",
+                  "guid": "a271bd28-cc07-41f4-b5db-4e48fdaa43d5",
+                  "heading": "System interfaces",
+                  "helpRef": "9.6.4.1",
+                  "type": "SEC"
+                },
+                {
+                  "id": "6",
+                  "guid": "d23b357a-a6df-4ce1-adb5-2d7627255426",
+                  "heading": "User interfaces",
+                  "helpRef": "9.6.4.2",
+                  "type": "SEC"
+                },
+                {
+                  "id": "7",
+                  "guid": "20883a57-046b-4a8c-8208-c63603690d2c",
+                  "heading": "Hardware interfaces",
+                  "helpRef": "9.6.4.3",
+                  "type": "SEC"
+                },
+                {
+                  "id": "8",
+                  "guid": "69424ac0-4437-4e72-af39-283ac4dc47f5",
+                  "heading": "Software interfaces",
+                  "helpRef": "9.6.4.4",
+                  "type": "SEC"
+                },
+                {
+                  "id": "9",
+                  "guid": "5eebbceb-0640-4afa-bdc3-cd6fa495f583",
+                  "heading": "Communications interfaces",
+                  "helpRef": "9.6.4.5",
+                  "type": "SEC"
+                },
+                {
+                  "id": "10",
+                  "guid": "ee41e704-fc3f-4e76-bcc1-39c4605e1e7d",
+                  "heading": "Memory constraints",
+                  "helpRef": "9.6.4.6",
+                  "type": "SEC"
+                },
+                {
+                  "id": "11",
+                  "guid": "c7cda9cc-16f7-44c7-99de-c13d7504fabb",
+                  "heading": "Operations",
+                  "helpRef": "9.6.4.7",
+                  "type": "SEC"
+                },
+                {
+                  "id": "12",
+                  "guid": "4c1fc357-2609-424f-8078-32391cc683fd",
+                  "heading": "Site adaptation requirements",
+                  "helpRef": "9.6.4.8",
+                  "type": "SEC"
+                },
+                {
+                  "id": "13",
+                  "guid": "2e66d4db-892c-4621-bfa4-41e54c4b6728",
+                  "heading": "Interfaces with  services",
+                  "helpRef": "9.6.4.9",
+                  "type": "SEC"
+                }
+              ]
+            },
+            {
+              "id": "14",
+              "guid": "438a3ea5-7d4c-443b-a107-4d2322219295",
+              "heading": "Product functions",
+              "helpRef": "9.6.5",
+              "type": "SEC"
+            },
+            {
+              "id": "15",
+              "guid": "8137e1b3-2f01-43f6-8831-eba5747f19e9",
+              "heading": "User  characteristics",
+              "helpRef": "9.6.6",
+              "type": "SEC"
+            },
+            {
+              "id": "16",
+              "guid": "5474636d-8e93-404a-9443-b1a84f814e06",
+              "heading": "Limitations",
+              "helpRef": "9.6.7",
+              "type": "SEC"
+            },
+            {
+              "id": "17",
+              "guid": "f3e6d0dd-9b2e-4c45-a123-6b72becd308c",
+              "heading": "Assumptions and dependencies",
+              "helpRef": "9.6.8",
+              "type": "SEC"
+            },
+            {
+              "id": "18",
+              "guid": "2363cda7-6f57-4553-8fdb-75635af165a9",
+              "heading": "Definitions",
+              "helpRef": "9.2.3",
+              "type": "SEC"
+            },
+            {
+              "id": "19",
+              "guid": "ca5940ec-d3b4-4ca8-ae74-9d33bbd0feac",
+              "heading": "Acronyms and abbreviations",
+              "helpRef": "9.2.5",
+              "type": "SEC"
+            }
+          ]
+        },
+        {
+          "id": "20",
+          "guid": "68dcc69c-43f5-4a91-bd09-4bf5c918c8fc",
+          "heading": "Requirements",
+          "helpRef": "9.6.10",
+          "type": "SEC",
+          "children": [
+            {
+              "id": "21",
+              "guid": "443471ee-c8ad-4556-b698-43b48e8c9716",
+              "heading": "External interfaces",
+              "helpRef": "9.6.11",
+              "type": "SEC"
+            },
+            {
+              "id": "22",
+              "guid": "b872c846-7b4e-4f6e-abc0-6bedcb502915",
+              "heading": "Functions",
+              "helpRef": "9.6.12",
+              "type": "SEC"
+            },
+            {
+              "id": "32",
+              "guid": "4b5f0682-43dc-4046-85e8-45c70e6e040a",
+              "text": "<p>RF-01 Búsqueda multicriterio: El sistema deberá permitir buscar productos por código, nombre técnico y sinónimos locales registrados en el glosario, mostrando simultáneamente existencias disponibles, precio y atributos técnicos principales (potencia en HP, tensión, corriente y dimensiones).</p>",
+              "priority": "H",
+              "rationale": "<p>Implementa StRS-26 tras validación de glosario local</p>",
+              "source": "ACTA-ELI-CAJ-01 / Gemini + Auditoría Equipo",
+              "status": "Approved",
+              "type": "FR",
+              "history": [
+                {
+                  "affectedNodeId": "20",
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:51:39.895Z",
+                  "docId": "SRS",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:51:39.895Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:51:51.463Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": "ACTA-ELI-CAJ-01"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:52:01.066Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:52:16.437Z"
+                },
+                {
+                  "attributesChanged": {
+                    "priority": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:52:21.405Z"
+                },
+                {
+                  "attributesChanged": {
+                    "status": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:52:24.402Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:52:30.719Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": "<p>Implementa StRS-26 tras validación de glosario local</p>"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:54:05.770Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": "<p>Implementa StRS-32 tras validación de glosario local</p>"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:56:49.276Z"
+                }
+              ]
+            },
+            {
+              "id": "33",
+              "guid": "9d78d10c-b64a-4af1-98d4-478f0491571a",
+              "text": "<p>RF-02 Recomendación informativa de complementos: El sistema deberá mostrar en pantalla una lista de productos complementarios compatibles con stock positivo cuando se seleccione un artículo principal, sin agregar automáticamente ítems al pedido ni sustituir productos agotados sin confirmación explícita del vendedor (Regla RE-02).</p>",
+              "priority": "H",
+              "rationale": "<p>Implementa StRS-27 descartando sustitución automática sugerida por IA</p>",
+              "source": "ACTA-ELI-CAJ-02, ADM-01 / Auditado (corregido de Gemini)",
+              "status": "Approved",
+              "type": "FR",
+              "links": {
+                "derives": [
+                  "StRS-27"
+                ]
+              },
+              "history": [
+                {
+                  "affectedNodeId": "20",
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:53:07.939Z",
+                  "docId": "SRS",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:53:07.939Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:53:11.108Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:53:16.505Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:53:22.449Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": "<p>Implementa StRS-27 descartando sustitución automática sugerida por IA</p>"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:53:59.133Z"
+                },
+                {
+                  "attributesChanged": {
+                    "priority": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:54:12.510Z"
+                },
+                {
+                  "attributesChanged": {
+                    "status": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:54:13.677Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": "<p>Implementa StRS-33 descartando sustitución automática sugerida por IA</p>"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:57:10.862Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "StRS-27"
+                    ],
+                    "type": "derives"
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T17:51:08.277Z"
+                }
+              ]
+            },
+            {
+              "id": "34",
+              "guid": "5c83e25e-05e3-4073-a2d1-76059b29ffcb",
+              "deleted": true,
+              "text": "<p>RNF-01 Tiempo de respuesta en mostrador: El sistema deberá devolver los resultados de búsqueda y sugerencias de complementos en un tiempo igual o inferior a 2,0 segundos en el percentil 95 bajo operacion normal de mostrador en hora pico.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "20",
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:54:41.006Z",
+                  "docId": "SRS",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:54:41.006Z"
+                },
+                {
+                  "attributesChanged": {
+                    "deleted": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:54:52.898Z"
+                }
+              ]
+            },
+            {
+              "id": "23",
+              "guid": "bc9320d1-5b7e-4b00-86ce-bc2b1cc00b3a",
+              "heading": "Usability requirements",
+              "helpRef": "9.6.13",
+              "type": "SEC"
+            },
+            {
+              "id": "24",
+              "guid": "f2c5c508-69d3-41f5-af82-bfdc15fa0bda",
+              "heading": "Performance requirements",
+              "helpRef": "9.6.14",
+              "type": "SEC"
+            },
+            {
+              "id": "35",
+              "guid": "4da6b6bd-c9f9-40fa-8d30-65e58009e527",
+              "text": "<p>RNF-01 Tiempo de respuesta en mostrador: El sistema deberá devolver los resultados de búsqueda y sugerencias de complementos en un tiempo igual o inferior a 2,0 segundos en el percentil 95 bajo operacion normal de mostrador en hora pico.</p>",
+              "priority": "H",
+              "rationale": "<p>Garantiza fluidez de atención frente a StRS-26 y StRS-28</p>",
+              "source": "ACTA-ELI-CAJ-02 / Métrica Equipo",
+              "status": "Approved",
+              "type": "NFR",
+              "history": [
+                {
+                  "affectedNodeId": "20",
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:55:12.061Z",
+                  "docId": "SRS",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:55:12.061Z"
+                },
+                {
+                  "attributesChanged": {
+                    "source": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:55:17.263Z"
+                },
+                {
+                  "attributesChanged": {
+                    "rationale": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:55:21.004Z"
+                },
+                {
+                  "attributesChanged": {
+                    "priority": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:55:23.523Z"
+                },
+                {
+                  "attributesChanged": {
+                    "status": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:55:24.349Z"
+                },
+                {
+                  "attributesChanged": {
+                    "type": null
+                  },
+                  "changedBy": {
+                    "company": "UTEQ",
+                    "email": "jgilcesc3@uteq.edu.ec",
+                    "name": "Jose Gilces"
+                  },
+                  "changedOn": "2026-12-02T16:55:30.901Z"
+                }
+              ]
+            },
+            {
+              "id": "25",
+              "guid": "d5f40658-f0c6-470e-a655-bac1d0e70cba",
+              "heading": "Logical database requirements",
+              "helpRef": "9.6.15",
+              "type": "SEC"
+            },
+            {
+              "id": "26",
+              "guid": "9e5eaaa8-6f83-4c26-aeb7-9d2382752c3e",
+              "heading": "Design constraints",
+              "helpRef": "9.6.16",
+              "type": "SEC"
+            },
+            {
+              "id": "27",
+              "guid": "beace9ba-5dd1-4f4b-a2fc-7fbf6391d442",
+              "heading": "Standards compliance",
+              "helpRef": "9.6.17",
+              "type": "SEC"
+            },
+            {
+              "id": "28",
+              "guid": "d59f868e-688c-4cf1-9b34-9051dd07ad6c",
+              "heading": "Software system attributes",
+              "helpRef": "9.6.18",
+              "type": "SEC"
+            }
+          ]
+        },
+        {
+          "id": "29",
+          "guid": "e5ec6585-7943-434b-bb58-8d1090f0119b",
+          "heading": "Verification",
+          "helpRef": "9.6.19",
+          "type": "SEC"
+        },
+        {
+          "id": "30",
+          "guid": "b01d09e4-c3ba-4da7-9788-0477b05e5275",
+          "heading": "Supporting information",
+          "helpRef": "9.6.20",
+          "type": "SEC"
+        },
+        {
+          "id": "31",
+          "guid": "3eea59de-f089-4f60-ad78-95ab7c797c8d",
+          "heading": "References",
+          "helpRef": "9.2.4",
+          "type": "SEC"
+        }
+      ],
+      "attributes": {
+        "difficulty": {
+          "name": "Difficulty",
+          "type": "enum",
+          "values": [
+            {
+              "key": "E",
+              "label": "Easy"
+            },
+            {
+              "key": "N",
+              "label": "Nominal"
+            },
+            {
+              "key": "D",
+              "label": "Difficult"
+            }
+          ]
+        },
+        "owner": {
+          "name": "Owner",
+          "type": "string"
+        },
+        "priority": {
+          "name": "Priority",
+          "type": "enum",
+          "values": [
+            {
+              "key": "L",
+              "label": "Low"
+            },
+            {
+              "key": "M",
+              "label": "Medium"
+            },
+            {
+              "key": "H",
+              "label": "High"
+            }
+          ]
+        },
+        "rationale": {
+          "name": "Rationale",
+          "type": "xhtml"
+        },
+        "source": {
+          "name": "Source",
+          "type": "string"
+        },
+        "status": {
+          "name": "Status",
+          "type": "enum",
+          "values": [
+            {
+              "key": "Draft"
+            },
+            {
+              "key": "Ready"
+            },
+            {
+              "key": "Reviewed"
+            },
+            {
+              "key": "Approved"
+            },
+            {
+              "key": "Released"
+            }
+          ]
+        },
+        "type": {
+          "name": "Type",
+          "type": "enum",
+          "values": [
+            {
+              "key": "FR",
+              "label": "Functional Requirement"
+            },
+            {
+              "key": "INT",
+              "label": "Interface Requirement"
+            },
+            {
+              "key": "NFR",
+              "label": "Non-func. Requirement"
+            },
+            {
+              "key": "SEC",
+              "label": "Section"
+            },
+            {
+              "key": "INF",
+              "label": "Information"
+            }
+          ]
+        },
+        "verMethod": {
+          "name": "Ver. Method",
+          "type": "enum",
+          "values": [
+            {
+              "key": "T",
+              "label": "Test"
+            },
+            {
+              "key": "D",
+              "label": "Demonstration"
+            },
+            {
+              "key": "I",
+              "label": "Inspection"
+            },
+            {
+              "key": "A",
+              "label": "Analysis"
+            }
+          ]
+        }
+      },
+      "templateColumns": {
+      },
+      "views": {
+        "Primary": {
+          "columns": [
+            {
+              "columnId": "id",
+              "width": 77
+            },
+            {
+              "columnId": "type",
+              "width": 97
+            },
+            {
+              "columnId": "description",
+              "width": 372
+            },
+            {
+              "columnId": "source",
+              "width": 150
+            },
+            {
+              "columnId": "rationale",
+              "width": 150
+            },
+            {
+              "columnId": "priority",
+              "width": 96
+            },
+            {
+              "columnId": "status",
+              "width": 86
+            },
+            {
+              "columnId": "verMethod",
+              "width": 105
+            }
+          ],
+          "default": true
+        }
+      }
+    }
+  ],
+  "attachments": {
+  },
+  "traceability": {
+    "derives": {
+      "name": "derives from",
+      "source": "SRS",
+      "target": "StRS"
+    }
+  },
+  "metadata": {
+    "format": "2.22",
+    "saveHistory": true
+  }
+}
