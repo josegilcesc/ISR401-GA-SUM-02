@@ -1,0 +1,31 @@
+================================================================================
+ARTEFACTO DE ENTRADA (ANONIMIZADO CONFORME A LOPDP)
+Proyecto: PVIA (Establecimiento de Suministros Eléctricos - Quevedo, Los Ríos)
+Fuentes consolidadas: ACTA-ELI-CAJ-01, ACTA-ELI-CAJ-02 y ACTA-ELI-ADM-01
+Fecha de levantamiento original: 19 de noviembre de 2026
+================================================================================
+
+[FRAGMENTO 1 - Rol: Cajera con experiencia (SH-01) | Ref: ACTA-ELI-CAJ-01]
+"Los clientes llegan al mostrador pidiendo los materiales con nombres comunes
+de aqui, por ejemplo dicen 'deme un automatico', 'una vela', 'un breaker',
+'un taipe' o 'una boquilla'. El sistema contable actual (EXT-02) solo busca
+por codigo o por el nombre tecnico exacto de factura. Cuando viene alguien a
+pedir una bomba de agua, yo le pregunto de donde succiona, el tipo de pozo,
+la altura y el volumen a llenar; todo eso me lo se de memoria, igual que los
+precios y que accesorios van juntos."
+
+[FRAGMENTO 2 - Rol: Vendedor nuevo (SH-04) | Ref: ACTA-ELI-CAJ-02]
+"Como llevo poco tiempo en el puesto, cuando me hacen una consulta tecnica
+tardo entre cinco y diez minutos revisando catalogos fisicos o preguntando a
+la cajera para ver potencia en HP, tension o dimensiones. Ademas, a veces el
+cliente lleva un producto y luego regresa porque se olvido llevar un complemento
+necesario para la instalacion."
+
+[FRAGMENTO 3 - Rol: Propietario (SH-03) | Ref: ACTA-ELI-ADM-01]
+"No queremos reemplazar el sistema contable actual porque funciona bien con
+el SRI; la PVIA debe convivir con el sin duplicar inventarios. Tampoco quiero
+que el sistema recomiende sustitutos de forma automatica si un producto esta
+agotado, porque un error tecnico puede danar el equipo del cliente; preferimos
+informar las caracteristicas y pedir el producto exacto en 24 a 48 horas.
+La PVIA sugiere, pero la decision final siempre la toma el vendedor (RE-02)."
+================================================================================
